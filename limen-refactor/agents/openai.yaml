@@ -1,0 +1,13 @@
+interface:
+  display_name: Limen 递归重构
+  short_description: 沿一条实际操作隔离局部状态机、验证联合提交并从上次补丁接续重构
+  default_prompt: 用 $limen-refactor 继续 Limen 重构，先核对上次补丁与验证证据，再推进下一条操作。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
